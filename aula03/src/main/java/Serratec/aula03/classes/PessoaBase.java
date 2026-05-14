@@ -1,0 +1,37 @@
+package Serratec.aula03.classes;
+
+import jakarta.persistence.MappedSuperclass;
+
+@MappedSuperclass
+public abstract class PessoaBase {
+
+    private String telefone;
+
+    private String endereco;
+
+    private Boolean ativo;
+
+    public String getTelefone() {
+        return telefone;
+    }
+
+    public void setTelefone(String telefone) {
+        this.telefone = telefone;
+    }
+
+    public String getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
+    }
+
+    public Boolean getAtivo() {
+        return ativo;
+    }
+
+    public void setAtivo(Boolean ativo) {
+        this.ativo = ativo;
+    }
+}

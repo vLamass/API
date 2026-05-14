@@ -6,6 +6,7 @@ import java.time.LocalDate;
 import org.hibernate.validator.constraints.br.CPF;
 
 import jakarta.persistence.Column;
+import jakarta.persistence.Embedded;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -15,9 +16,16 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.Size;
 
 
+
 @Entity
 @Table(name = "cliente")
 public class Cliente {
+
+@Embedded
+private DocumentoCliente documentoCliente;
+@Embedded
+private PessoaBase pessoaBase;
+
 
 @Id
 @GeneratedValue(strategy=GenerationType.IDENTITY)
