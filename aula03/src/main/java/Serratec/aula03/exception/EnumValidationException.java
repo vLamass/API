@@ -1,6 +1,6 @@
 package Serratec.aula03.exception;
 
-public class EnumValidationException extends RuntimeException {
+public class EnumValidationException extends Exception {
 
     public EnumValidationException(String message){
         super(message);

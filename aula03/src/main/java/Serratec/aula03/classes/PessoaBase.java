@@ -11,6 +11,17 @@ public abstract class PessoaBase {
 
     private Boolean ativo;
 
+
+
+        public PessoaBase(String telefone, String endereco, Boolean ativo) {
+        this.telefone = telefone;
+        this.endereco = endereco;
+        this.ativo = ativo;
+    }
+
+    public PessoaBase() {
+    }
+
     public String getTelefone() {
         return telefone;
     }
